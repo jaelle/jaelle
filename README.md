@@ -1,0 +1,1 @@
+I also build and write as [Sayshara](https://github.com/saysharastuff), where I explore creative tools, accessible AI, and projects inspired by reading and writing. I feature selected projects from both accounts here.
